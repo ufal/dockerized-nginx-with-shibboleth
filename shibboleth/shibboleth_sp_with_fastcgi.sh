@@ -24,9 +24,9 @@ function get {
 get log4shib 2.0.1 https://shibboleth.net/downloads/log4shib/2.0.1/
 get xerces-c 3.3.0 https://archive.apache.org/dist/xerces/c/3/sources/
 get xml-security-c 3.0.0 https://shibboleth.net/downloads/xml-security-c/3.0.0/
-get xmltooling 3.3.0 https://shibboleth.net/downloads/c++-opensaml/3.3.0/
-get opensaml 3.3.1 https://shibboleth.net/downloads/c++-opensaml/3.3.1/
-get shibboleth-sp 3.6.0 https://shibboleth.net/downloads/service-provider/3.6.0/
+get xmltooling 3.3.1 https://shibboleth.net/downloads/c++-opensaml/3.3.2/
+get opensaml 3.3.2 https://shibboleth.net/downloads/c++-opensaml/3.3.2/
+get shibboleth-sp 3.6.1 https://shibboleth.net/downloads/service-provider/3.6.1/
 
 
 function compile {
